@@ -90,7 +90,7 @@ p.ph, blockquote.ph { padding: 12px 14px; }
 .hero__content { display: flex; flex-direction: column; align-items: center; }
 .hero__mark { --w: clamp(170px, 24vw, 270px); position: relative; display: inline-block; vertical-align: top; width: var(--w); height: calc(var(--w) * 1.04); margin-bottom: 18px; perspective: 900px; }
 .hero__logo { display: block; width: 100%; filter: drop-shadow(0 6px 30px rgba(0,0,0,.6)); }
-/* Intro on every load: silver fills the wreath from the bottom up like a meter, the logo spins 360, then it leaves the screen */
+/* Intro on every load: silver fills the wreath from the bottom up like a meter, the logo spins 360, then it leaves the screen; its space stays so nothing below moves */
 .hero__mark::after { content: ""; position: absolute; inset: 0; pointer-events: none; clip-path: inset(100% 0 0 0);
   background: linear-gradient(180deg, #f7f8fa 0%, #c9ced4 35%, #8d939a 60%, #e3e6ea 80%, #a7adb4 100%);
   -webkit-mask: url(../images/emblem-hd.webp) center / contain no-repeat; mask: url(../images/emblem-hd.webp) center / contain no-repeat; }
@@ -98,7 +98,7 @@ p.ph, blockquote.ph { padding: 12px 14px; }
 .hero__mark.is-in { animation: mark-spin 1.2s 2.1s cubic-bezier(.65,0,.35,1) both, mark-out .9s 3.4s cubic-bezier(.5,0,.75,0) forwards; }
 @keyframes mark-fill { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
 @keyframes mark-spin { from { transform: rotateY(0); } to { transform: rotateY(360deg); } }
-@keyframes mark-out { to { opacity: 0; transform: scale(.4); height: 0; margin-bottom: 0; visibility: hidden; } }
+@keyframes mark-out { to { opacity: 0; transform: scale(.4); visibility: hidden; } }
 .hero__title { font: italic 800 clamp(40px, 7vw, 84px)/1 var(--display); text-transform: uppercase; letter-spacing: .02em; margin-bottom: 22px; }
 .ruled { display: flex; align-items: center; justify-content: center; gap: 22px; margin-top: 10px; font: italic 600 clamp(18px, 2.6vw, 30px)/1 var(--display); letter-spacing: .42em; }
 .ruled::before, .ruled::after { content: ""; flex: 0 1 140px; height: 1px; background: rgba(236, 228, 210, .7); }
@@ -237,7 +237,7 @@ input[aria-invalid="true"] { border-color: #e08a7a; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
-  .hero__mark { display: none; }
+  .hero__mark { visibility: hidden; }
   .hero__bg img { transform: none; }
 }
 
