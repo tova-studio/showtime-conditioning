@@ -59,5 +59,8 @@ A one-page website for Showtime Conditioning (coach Jackson Rossiter-Campbell), 
 - `css/style.css`: all styling. Change the colours and fonts in section 1.
 - `js/main.js`: the menu, reveal on scroll, the enquiry form, and both videos (they play silently while on screen, have a pause button, and never move for people who turn off motion).
 
+## Live
+Published at https://tova-studio.github.io/showtime-conditioning/ from its own repo, `tova-studio/showtime-conditioning` (GitHub Pages, `main`). To update it, commit here and push to that repo by URL (no saved remote).
+
 ## Preview
 Run `python3 -m http.server 8080` in this folder, then open http://localhost:8080.
