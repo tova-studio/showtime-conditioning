@@ -25,10 +25,10 @@ A one-page website for Showtime Conditioning (coach Jackson Rossiter-Campbell), 
   - the fight photos carry their photographers' watermarks (Andrew Wilson Photography and @SMGulleryComatSport), and are credited under the gallery.
 - **Supplied training video:**
   - cut to the training clips (`video/training.mp4`, muted, 25 s);
-  - its caption is used as the training quote.
+  - it sits in the gallery ("Train like a fighter"), with its caption as the quote.
 - **Supplied fight video:**
   - the full bout, 80 s, with sound (`video/fight.mp4`);
-  - it sits in "In the ring" and only loads when someone presses play.
+  - it sits in "Fight like a fighter" and only loads when someone presses play.
 - **Logo:** taken from the opening frame of the video (`images/logo.webp`, `images/emblem.webp`, `images/favicon.png`). Replace it with the original logo file when Jackson has one.
 - Everything else is a marked placeholder. Placeholders show as gold dashed boxes on the page.
 
