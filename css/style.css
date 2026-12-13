@@ -91,12 +91,18 @@ p.ph, blockquote.ph { padding: 12px 14px; }
 .hero__mark { --w: clamp(170px, 24vw, 270px); position: relative; display: inline-block; vertical-align: top; width: var(--w); height: calc(var(--w) * 1.04); margin-bottom: 18px; perspective: 900px; }
 .hero__logo { display: block; width: 100%; filter: drop-shadow(0 6px 30px rgba(0,0,0,.6)); }
 /* Intro on every load: silver fills the wreath from the bottom up like a meter, the logo spins 360, then it leaves the screen */
-.hero__mark::after { content: ""; position: absolute; inset: 0; pointer-events: none; clip-path: inset(100% 0 0 0);
-  background: linear-gradient(180deg, #f7f8fa 0%, #c9ced4 35%, #8d939a 60%, #e3e6ea 80%, #a7adb4 100%);
+.hero__mark::after { content: ""; position: absolute; inset: 0; pointer-events: none; clip-path: inset(100% 0 0 0); background: #fff;
   -webkit-mask: url(../images/emblem-hd.webp) center / contain no-repeat; mask: url(../images/emblem-hd.webp) center / contain no-repeat; }
-.hero__mark.is-in::after { animation: mark-fill 1.6s .4s cubic-bezier(.45,0,.25,1) forwards; }
-.hero__mark.is-in { animation: mark-spin 1.2s 2.1s cubic-bezier(.65,0,.35,1) both, mark-out .9s 3.4s cubic-bezier(.5,0,.75,0) forwards; }
+/* the band of light that rides up with the white fill */
+.hero__mark::before { content: ""; position: absolute; left: -12%; right: -12%; bottom: -9%; height: 18%; z-index: 1; pointer-events: none; opacity: 0;
+  background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(255,255,255,.95), rgba(255,255,255,.45) 40%, transparent 72%); mix-blend-mode: screen; filter: blur(2px); }
+.hero__mark.is-in::after { animation: mark-fill 1.8s .4s cubic-bezier(.45,0,.3,1) forwards; }
+.hero__mark.is-in::before { animation: mark-band 1.8s .4s cubic-bezier(.45,0,.3,1) forwards; }
+.hero__mark.is-in .hero__logo { animation: mark-glow 3s .4s ease-in-out forwards; }
+.hero__mark.is-in { animation: mark-spin 1.2s 2.3s cubic-bezier(.65,0,.35,1) both, mark-out .9s 3.6s cubic-bezier(.5,0,.75,0) forwards; }
 @keyframes mark-fill { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes mark-band { 0% { opacity: 0; bottom: -9%; } 10% { opacity: 1; } 88% { opacity: 1; } 100% { opacity: 0; bottom: 91%; } }
+@keyframes mark-glow { 0% { filter: drop-shadow(0 6px 30px rgba(0,0,0,.6)); } 60%, 100% { filter: drop-shadow(0 0 14px rgba(255,255,255,.55)) drop-shadow(0 0 36px rgba(255,255,255,.3)); } }
 @keyframes mark-spin { from { transform: rotateY(0); } to { transform: rotateY(360deg); } }
 @keyframes mark-out { to { opacity: 0; transform: scale(.4); height: 0; margin-bottom: 0; visibility: hidden; } }
 .hero__title { font: italic 800 clamp(40px, 7vw, 84px)/1 var(--display); text-transform: uppercase; letter-spacing: .02em; margin-bottom: 22px; }
