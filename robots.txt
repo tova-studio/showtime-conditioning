@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# PLACEHOLDER: set the real domain
+Sitemap: https://example.com/sitemap.xml

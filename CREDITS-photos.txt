@@ -1,0 +1,7 @@
+- images/hero*.webp: Pixabay photo 1514845 by harutmovsisyan (https://pixabay.com/photos/box-sport-men-training-male-1514845/), Pixabay Content License. Placeholder until the client's own photos.
+- images/boxing*.webp: Pixabay photo 5015857 by graphanix (https://pixabay.com/photos/kickboxing-boxing-boxing-bag-5015857/), Pixabay Content License. Placeholder until the client's own photos.
+- images/strength*.webp: Pixabay photo 534615 by Ichigo121212 (https://pixabay.com/photos/crossfit-sports-fitness-training-534615/), Pixabay Content License. Placeholder until the client's own photos.
+- images/ropes*.webp: Pixabay photo 828764 by scottwebb (https://pixabay.com/photos/training-ropes-workout-fitness-828764/), Pixabay Content License. Placeholder until the client's own photos.
+- images/gym*.webp: Pixabay photo 1839088 by Pexels (https://pixabay.com/photos/dark-effort-exercise-fitness-gym-1839088/), Pixabay Content License. Placeholder until the client's own photos.
+- images/gloves*.webp: Pixabay photo 2005912 by kalhh (https://pixabay.com/photos/boxing-gloves-wall-boxing-2005912/), Pixabay Content License. Placeholder until the client's own photos.
+- images/sprint*.webp: Pixabay photo 1840437 by Pexels (https://pixabay.com/photos/athlete-runner-sprint-fast-black-1840437/), Pixabay Content License. Placeholder until the client's own photos.
