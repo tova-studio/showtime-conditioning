@@ -1,5 +1,5 @@
 // Showtime Conditioning: small, dependency-free scripts.
-// 1 nav (solid on scroll, mobile menu)  2 reveal on scroll  3 enquiry form (Formspree)  4 videos  5 footer year
+// 1 nav (solid on scroll, mobile menu)  2 reveal on scroll  3 enquiry form (FormSubmit)  4 videos  5 footer year
 (() => {
   'use strict';
   document.documentElement.classList.add('js');
@@ -40,7 +40,7 @@
     items.forEach((el) => io.observe(el));
   }
 
-  // 3. Enquiry form: sent to Formspree without leaving the page
+  // 3. Enquiry form: sent to Jackson's email through FormSubmit without leaving the page
   const form = document.querySelector('.form');
   const status = form.querySelector('.form__status');
   const say = (text, kind) => { status.textContent = text; status.className = 'form__status ' + (kind || ''); };
@@ -53,13 +53,12 @@
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) bad = email;
     if (bad) { bad.setAttribute('aria-invalid', 'true'); bad.focus(); say(bad === name ? 'Please add your name.' : 'Please add a valid email address.', 'err'); return; }
 
-    if (form.action.includes('YOUR_FORM_ID')) { say('The enquiry form is not connected yet. Please message us on Instagram for now.', 'err'); return; }
-
     const button = form.querySelector('button');
     button.disabled = true; say('Sending...');
     try {
       const r = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-      if (!r.ok) throw new Error(String(r.status));
+      const data = await r.json().catch(() => ({}));
+      if (!r.ok || String(data.success) === 'false') throw new Error(String(r.status));
       form.reset();
       say('Thanks! Your enquiry has been sent. Jackson will be in touch soon.', 'ok');
     } catch {

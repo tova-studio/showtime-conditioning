@@ -13,7 +13,7 @@ A one-page website for Showtime Conditioning (coach Jackson Rossiter-Campbell), 
 
 ## Where the content comes from (as of 13 Dec 2026)
 - **Instagram profile:**
-  - the coach's name;
+  - the coach's name (bio details came from Jackson directly);
   - the four services (in the bio).
 - **Showtime's flyer, as supplied:**
   - the "Whether your goal is to lose weight, build muscle..." line;
@@ -40,21 +40,19 @@ A one-page website for Showtime Conditioning (coach Jackson Rossiter-Campbell), 
   The site uses showtime.conditioning.
 - **Using the fight photos:** check he's happy to use them, and that the photographers are fine with them being used on the site.
 
-## Still needed before launch
-1. **Bio:**
-   - Jackson's bio and boxing record (titles, belts, medals: only what he confirms);
-   - his qualifications.
-2. **Contact:**
-   - training location;
-   - email and phone.
-3. **Small group HIIT:** price and times.
-4. **Testimonials:** real ones, each with the client's permission.
-5. **Domain name:** then update the canonical, og:url, og:image and logo links, `sitemap.xml` and `robots.txt`, and add a `CNAME` file.
-6. **Enquiry form:**
-   - create a free Formspree form (formspree.io) that sends to Jackson's email;
-   - replace `YOUR_FORM_ID` in `index.html`.
+## From Jackson (13 Dec 2026)
+- Jackson "Showtime" Rossiter-Campbell; qualified personal trainer and fitness instructor.
+- Fights out of, and trains clients at, Barry's Elite Boxing, Christchurch.
+- Proudest moments: South Island Golden Gloves, the Jack Grant belt (old gym), Novice Champs in his first amateur fight. Goal: the pros.
+- Email: jackoq6000@gmail.com (shown on the site and used by the enquiry form).
+- No original logo file: `images/logo.webp`, `emblem.webp`, `favicon.png` and `apple-touch-icon.png` were rebuilt in high resolution from the clearest frames of the video.
 
-   Until then, the form tells people to message on Instagram.
+## Still needed
+1. **Phone number** (left off the site for now).
+2. **Small group HIIT:** price and times (the site says to message for them).
+3. **Testimonials:** the section is hidden (`hidden` on `#results`) until there are real ones.
+4. **Enquiry form:** goes through FormSubmit (formsubmit.co, free, no account). The first enquiry sends Jackson a one-time "Activate form" email; nothing arrives until he clicks it.
+5. **Domain name:** then update canonical, og:url, og:image, the schema links, `sitemap.xml` and `robots.txt`.
 
 ## Files
 - `index.html`: the page.

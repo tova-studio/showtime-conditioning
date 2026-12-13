@@ -229,3 +229,7 @@ input[aria-invalid="true"] { border-color: #e08a7a; }
   .js .reveal { opacity: 1; transform: none; }
   .hero__bg img { transform: none; }
 }
+
+/* About: Jackson's own words as a pull quote */
+.pull { margin: 26px 0 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--cream); font: italic 700 clamp(20px, 2.4vw, 26px)/1.25 var(--display); }
+.pull cite { display: block; margin-top: 10px; font: 600 13px/1 var(--display); font-style: normal; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
