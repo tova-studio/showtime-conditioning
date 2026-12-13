@@ -19,6 +19,13 @@
   };
   toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
   menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+  // The logo in the header takes you back to the top of the page (the header itself is fixed, so #top alone would not scroll)
+  document.querySelector('.brand').addEventListener('click', (e) => {
+    e.preventDefault();
+    setMenu(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('is-open')) { setMenu(false); toggle.focus(); } });
 
   // 2. Reveal on scroll (everything is shown at once without IntersectionObserver or with reduced motion)
