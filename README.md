@@ -27,8 +27,8 @@ A one-page website for Showtime Conditioning (coach Jackson Rossiter-Campbell), 
   - cut to the training clips (`video/training.mp4`, muted, 25 s);
   - it sits in the training section ("Train like a fighter"), with its caption as the quote.
 - **Supplied fight video:**
-  - the full bout, 80 s, with sound (`video/fight.mp4`);
-  - it sits in the training section ("Fight like a fighter") and only loads when someone presses play.
+  - the full bout, 80 s, muted (`video/fight.mp4`);
+  - it sits in the training section ("Fight like a fighter") and plays silently while on screen.
 - **Logo:** taken from the opening frame of the video (`images/logo.webp`, `images/emblem.webp`, `images/favicon.png`). Replace it with the original logo file when Jackson has one.
 - Everything else is a marked placeholder. Placeholders show as gold dashed boxes on the page.
 
@@ -59,7 +59,7 @@ A one-page website for Showtime Conditioning (coach Jackson Rossiter-Campbell), 
 ## Files
 - `index.html`: the page.
 - `css/style.css`: all styling. Change the colours and fonts in section 1.
-- `js/main.js`: the menu, reveal on scroll, the enquiry form, and the video (plays only while on screen, with a pause button, and never moves for people who turn off motion).
+- `js/main.js`: the menu, reveal on scroll, the enquiry form, and both videos (they play silently while on screen, have a pause button, and never move for people who turn off motion).
 
 ## Preview
 Run `python3 -m http.server 8080` in this folder, then open http://localhost:8080.

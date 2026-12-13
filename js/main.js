@@ -1,5 +1,5 @@
 // Showtime Conditioning: small, dependency-free scripts.
-// 1 nav (solid on scroll, mobile menu)  2 reveal on scroll  3 enquiry form (Formspree)  4 training video  5 footer year
+// 1 nav (solid on scroll, mobile menu)  2 reveal on scroll  3 enquiry form (Formspree)  4 videos  5 footer year
 (() => {
   'use strict';
   document.documentElement.classList.add('js');
@@ -69,10 +69,11 @@
     }
   });
 
-  // 4. Training video: plays (muted) only while on screen; stays still with reduced motion; pause button
-  const video = document.querySelector('.duo__train video');
-  const vbtn = document.querySelector('.video__toggle');
-  if (video && vbtn) {
+  // 4. Videos: play muted and looping only while on screen; stay still with reduced motion; a pause button on each
+  document.querySelectorAll('.duo__video').forEach((box) => {
+    const video = box.querySelector('video');
+    const vbtn = box.querySelector('.video__toggle');
+    if (!video || !vbtn) return;
     let userPaused = still;
     const show = () => { vbtn.classList.toggle('is-paused', video.paused); vbtn.setAttribute('aria-label', video.paused ? 'Play video' : 'Pause video'); };
     vbtn.hidden = false; show();
@@ -84,7 +85,7 @@
         else if (!en.isIntersecting) video.pause();
       }, { threshold: 0.35 }).observe(video);
     }
-  }
+  });
 
   // 5. Footer year
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
