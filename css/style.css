@@ -88,7 +88,23 @@ p.ph, blockquote.ph { padding: 12px 14px; }
 .hero__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 40% 35%; filter: grayscale(1) contrast(1.15) brightness(.75); transform: scale(1.06); animation: heroZoom 14s var(--ease) forwards; }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse at 50% 45%, rgba(10,10,10,.45) 0%, rgba(10,10,10,.8) 60%, #0a0a0a 100%); }
 .hero__content { display: flex; flex-direction: column; align-items: center; }
-.hero__logo { width: clamp(170px, 24vw, 270px); margin-bottom: 18px; filter: drop-shadow(0 6px 30px rgba(0,0,0,.6)); }
+.hero__mark { position: relative; display: inline-block; width: clamp(170px, 24vw, 270px); margin-bottom: 18px; perspective: 900px; }
+.hero__logo { display: block; width: 100%; filter: drop-shadow(0 6px 30px rgba(0,0,0,.6)); }
+/* Intro, played once: a silver shine sweeps across the logo, it spins 360, then the shine fades away */
+.hero__mark::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: linear-gradient(115deg, transparent 30%, rgba(200,204,210,.55) 42%, #fff 50%, rgba(170,176,184,.7) 56%, transparent 68%) 150% 0 / 300% 100% no-repeat, linear-gradient(#cfd3d8, #8e949b);
+  background-blend-mode: screen;
+  -webkit-mask: url(../images/emblem-hd.webp) center / contain no-repeat; mask: url(../images/emblem-hd.webp) center / contain no-repeat; }
+.hero__mark.is-in::after { animation: mark-shine 3.4s .5s var(--ease) both; }
+.hero__mark.is-in { animation: mark-spin 1.3s 1.7s cubic-bezier(.65,0,.35,1) both; }
+@keyframes mark-shine {
+  0% { opacity: 0; background-position: 150% 0, 0 0; }
+  12% { opacity: 1; }
+  35% { background-position: -50% 0, 0 0; }
+  70% { opacity: .9; background-position: 150% 0, 0 0; }
+  100% { opacity: 0; background-position: -50% 0, 0 0; }
+}
+@keyframes mark-spin { from { transform: rotateY(0); } to { transform: rotateY(360deg); } }
 .hero__title { font: italic 800 clamp(40px, 7vw, 84px)/1 var(--display); text-transform: uppercase; letter-spacing: .02em; margin-bottom: 22px; }
 .ruled { display: flex; align-items: center; justify-content: center; gap: 22px; margin-top: 10px; font: italic 600 clamp(18px, 2.6vw, 30px)/1 var(--display); letter-spacing: .42em; }
 .ruled::before, .ruled::after { content: ""; flex: 0 1 140px; height: 1px; background: rgba(236, 228, 210, .7); }
@@ -227,6 +243,7 @@ input[aria-invalid="true"] { border-color: #e08a7a; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
+  .hero__mark.is-in, .hero__mark.is-in::after { animation: none; }
   .hero__bg img { transform: none; }
 }
 
