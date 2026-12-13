@@ -1,5 +1,5 @@
 // Showtime Conditioning: small, dependency-free scripts.
-// 1 nav (solid on scroll, mobile menu)  2 reveal on scroll  3 enquiry form (Formspree)  4 footer year
+// 1 nav (solid on scroll, mobile menu)  2 reveal on scroll  3 enquiry form (Formspree)  4 training video  5 footer year
 (() => {
   'use strict';
   document.documentElement.classList.add('js');
@@ -69,6 +69,23 @@
     }
   });
 
-  // 4. Footer year
+  // 4. Training video: plays (muted) only while on screen; stays still with reduced motion; pause button
+  const video = document.querySelector('.training__video video');
+  const vbtn = document.querySelector('.video__toggle');
+  if (video && vbtn) {
+    let userPaused = still;
+    const show = () => { vbtn.classList.toggle('is-paused', video.paused); vbtn.setAttribute('aria-label', video.paused ? 'Play video' : 'Pause video'); };
+    vbtn.hidden = false; show();
+    video.addEventListener('play', show); video.addEventListener('pause', show);
+    vbtn.addEventListener('click', () => { if (video.paused) { userPaused = false; video.play().catch(() => {}); } else { userPaused = true; video.pause(); } });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([en]) => {
+        if (en.isIntersecting && !userPaused) video.play().catch(() => {});
+        else if (!en.isIntersecting) video.pause();
+      }, { threshold: 0.35 }).observe(video);
+    }
+  }
+
+  // 5. Footer year
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
 })();
