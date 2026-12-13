@@ -132,16 +132,23 @@ p.ph, blockquote.ph { padding: 12px 14px; }
 
 /* 9. Training: phone-shaped video beside the words */
 .training { background: var(--bg); }
-.training__grid { display: grid; gap: clamp(40px, 6vw, 80px); align-items: center; }
-.training__video { position: relative; max-width: 380px; margin: 0 auto; border: 1px solid var(--line); background: #000; }
-.training__video video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
 .video__toggle { position: absolute; right: 12px; bottom: 12px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(236,228,210,.6); background: rgba(10,10,10,.6); cursor: pointer; }
 .video__toggle span { display: block; width: 12px; height: 14px; margin: 0 auto; border-left: 4px solid var(--cream); border-right: 4px solid var(--cream); }
 .video__toggle.is-paused span { width: 0; height: 0; border: 0; border-left: 13px solid var(--cream); border-top: 8px solid transparent; border-bottom: 8px solid transparent; margin-left: 16px; }
+.duo { display: grid; gap: 24px; margin-bottom: 44px; }
+.duo__item { margin: 0; background: var(--bg-2); border: 1px solid var(--line); }
+.duo__video { position: relative; background: #000; }
+.duo__video video { width: 100%; aspect-ratio: 9 / 16; max-height: 78vh; object-fit: cover; }
+.duo figcaption { padding: 22px 24px 26px; }
+.duo h3 { font: italic 800 clamp(28px, 3.6vw, 40px)/1 var(--display); text-transform: uppercase; margin-bottom: 10px; }
+.duo figcaption p { margin: 0; }
+.duo__goals { display: grid; gap: 24px; align-items: center; }
+.duo__goals .goals { margin: 0; }
+@media (min-width: 700px) { .duo { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1000px) { .duo__layout { display: grid; grid-template-columns: 1.6fr 1fr; gap: 56px; align-items: center; } .duo { margin-bottom: 0; } .duo__goals .btn { justify-self: start; } }
 .goals { list-style: none; padding: 0; margin: 0 0 34px; }
 .goals li { position: relative; padding: 12px 0 12px 34px; border-bottom: 1px solid var(--line); font: italic 600 22px/1.25 var(--display); text-transform: uppercase; letter-spacing: .04em; }
 .goals li::before { content: ""; position: absolute; left: 0; top: 50%; width: 18px; height: 9px; margin-top: -7px; border-left: 2px solid var(--cream); border-bottom: 2px solid var(--cream); transform: rotate(-45deg); }
-@media (min-width: 900px) { .training__grid { grid-template-columns: .8fr 1.2fr; } }
 
 /* 10. Prices: the flyer's ruled box */
 .prices { background: var(--bg-2); }
@@ -172,11 +179,6 @@ p.ph, blockquote.ph { padding: 12px 14px; }
 .grid img:hover { filter: none; transform: scale(1.015); }
 .grid .g1, .grid .g8 { grid-column: span 2; aspect-ratio: 3 / 2; }
 .grid .g2, .grid .g5 { object-position: 50% 20%; }
-.fight { display: grid; gap: 28px; align-items: center; margin-bottom: 40px; padding: clamp(20px, 3vw, 32px); border: 1px solid var(--line); background: var(--bg); }
-.fight__video { position: relative; max-width: 320px; width: 100%; margin: 0 auto; background: #000; }
-.fight__video video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
-.fight__text h3 { font: italic 800 clamp(34px, 5vw, 56px)/.95 var(--display); text-transform: uppercase; margin-bottom: 16px; }
-@media (min-width: 760px) { .fight { grid-template-columns: 320px 1fr; gap: 48px; } }
 .credit { margin: 16px 0 0; font-size: 13px; color: var(--muted); text-align: right; }
 @media (min-width: 900px) {
   .grid { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 230px; }

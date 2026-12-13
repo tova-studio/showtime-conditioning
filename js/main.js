@@ -70,7 +70,7 @@
   });
 
   // 4. Training video: plays (muted) only while on screen; stays still with reduced motion; pause button
-  const video = document.querySelector('.fight__video video');
+  const video = document.querySelector('.duo__train video');
   const vbtn = document.querySelector('.video__toggle');
   if (video && vbtn) {
     let userPaused = still;

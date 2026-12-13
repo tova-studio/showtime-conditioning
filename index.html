@@ -133,23 +133,44 @@
       </div>
     </section>
 
-    <!-- TRAINING (video + what you can train for) -->
+    <!-- TRAINING: the gym clip and the fight, side by side -->
     <section class="section training" id="training" aria-labelledby="training-title">
-      <div class="wrap training__grid">
-        <div class="training__video reveal">
-          <video src="video/fight.mp4" poster="video/fight-poster.webp" width="480" height="854" controls playsinline preload="none" aria-label="Jackson's boxing bout, from the first exchanges to the referee raising his hand"></video>
-        </div>
-        <div>
+      <div class="wrap">
+        <div class="section__head">
           <p class="eyebrow reveal">Training</p>
-          <h2 id="training-title" class="h2 reveal">Fight like<br>a fighter</h2>
-          <p class="section__lead reveal">Watch Jackson in the ring: the full bout, from the first exchanges to the referee raising his hand. Press play for sound.</p>
-          <ul class="goals reveal">
-            <li>Lose weight</li>
-            <li>Build muscle</li>
-            <li>Improve your fitness</li>
-            <li>Push your athletic performance to the next level</li>
-          </ul>
-          <a class="btn reveal" href="#enquire">Start your journey</a>
+          <h2 id="training-title" class="h2 reveal">Train like a fighter.<br>Fight like a fighter.</h2>
+        </div>
+        <div class="duo__layout">
+        <div class="duo">
+          <figure class="duo__item duo__train reveal">
+            <div class="duo__video">
+              <video src="video/training.mp4" poster="video/training-poster.webp" width="540" height="960" muted loop playsinline preload="none" aria-label="Training clips: deadlifts, kettlebell swings, medicine ball work, pull-ups and inverted rows"></video>
+              <button class="video__toggle" type="button" aria-label="Pause video" hidden><span aria-hidden="true"></span></button>
+            </div>
+            <figcaption>
+              <h3>Train like a fighter</h3>
+              <p class="muted">&ldquo;Today&rsquo;s focus was building functional strength and explosive power to help support kickboxing performance.&rdquo;</p>
+            </figcaption>
+          </figure>
+          <figure class="duo__item duo__fight reveal">
+            <div class="duo__video">
+              <video src="video/fight.mp4" poster="video/fight-poster.webp" width="480" height="854" controls playsinline preload="none" aria-label="Jackson's boxing bout, from the first exchanges to the referee raising his hand"></video>
+            </div>
+            <figcaption>
+              <h3>Fight like a fighter</h3>
+              <p class="muted">Jackson in the ring: the full bout, from the first exchanges to the referee raising his hand. Press play for sound.</p>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="duo__goals">
+            <ul class="goals reveal">
+              <li>Lose weight</li>
+              <li>Build muscle</li>
+              <li>Improve your fitness</li>
+              <li>Push your athletic performance to the next level</li>
+            </ul>
+            <a class="btn reveal" href="#enquire">Start your journey</a>
+        </div>
         </div>
       </div>
     </section>
@@ -210,17 +231,6 @@
             <h2 id="gallery-title" class="h2 reveal">In the ring</h2>
           </div>
           <a class="btn btn--ghost reveal" href="https://www.instagram.com/showtime.conditioning/" target="_blank" rel="noopener">See more on Instagram</a>
-        </div>
-        <div class="fight reveal">
-          <div class="fight__video">
-            <video src="video/training.mp4" poster="video/training-poster.webp" width="540" height="960" muted loop playsinline preload="none" aria-label="Training clips: deadlifts, kettlebell swings, medicine ball work, pull-ups and inverted rows"></video>
-            <button class="video__toggle" type="button" aria-label="Pause video" hidden><span aria-hidden="true"></span></button>
-          </div>
-          <div class="fight__text">
-            <p class="eyebrow">In the gym</p>
-            <h3>Train like a fighter</h3>
-            <p class="muted">&ldquo;Today&rsquo;s focus was building functional strength and explosive power to help support kickboxing performance.&rdquo;</p>
-          </div>
         </div>
         <div class="grid">
           <img class="g1 reveal" src="images/arms-raised-800.webp" srcset="images/arms-raised-800.webp 800w, images/arms-raised-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 100vw" width="800" height="534" alt="Jackson with both arms raised after a win in the red corner" loading="lazy">
