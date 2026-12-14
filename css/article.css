@@ -1,0 +1,50 @@
+/* Showtime Conditioning: articles (the list of articles and each article page). Uses the tokens in style.css. */
+
+/* The articles list */
+.articles-head { padding: calc(76px + clamp(48px, 8vw, 96px)) 0 clamp(32px, 5vw, 56px); text-align: center; }
+.articles-head .h2 { margin-bottom: 14px; }
+.articles-head p { max-width: 620px; margin: 0 auto; color: var(--muted); }
+.articles-grid { display: grid; gap: 28px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); padding-bottom: var(--space); }
+.article-card { display: flex; flex-direction: column; background: var(--bg-2); border: 1px solid var(--line); }
+.article-card__media { display: block; aspect-ratio: 3 / 2; overflow: hidden; }
+.article-card__media img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.1); transition: transform .6s var(--ease), filter .6s var(--ease); }
+.article-card:hover .article-card__media img { transform: scale(1.04); filter: grayscale(.2) contrast(1.05); }
+.article-card__date { margin: 20px 22px 6px; font: 600 13px/1 var(--display); letter-spacing: .24em; text-transform: uppercase; color: var(--muted); }
+.article-card__title { margin: 0 22px 10px; font: italic 800 28px/1 var(--display); text-transform: uppercase; }
+.article-card__title a { text-decoration: none; }
+.article-card__title a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.article-card__excerpt { margin: 0 22px 20px; color: var(--muted); font-size: 16px; }
+.article-card .actions { margin: auto 22px 22px; }
+
+/* One article */
+.article { padding-bottom: var(--space); }
+.article__head { position: relative; padding: calc(76px + clamp(48px, 8vw, 96px)) 0 clamp(28px, 4vw, 44px); text-align: center; }
+.article__crumbs { margin: 0 0 18px; font: 600 14px/1 var(--display); letter-spacing: .24em; text-transform: uppercase; color: var(--muted); }
+.article__crumbs a { text-decoration: none; }
+.article__crumbs a:hover { color: var(--cream); }
+.article h1 { max-width: 920px; margin: 0 auto 20px; font: italic 800 clamp(40px, 6.6vw, 76px)/.95 var(--display); text-transform: uppercase; letter-spacing: .01em; }
+.article__byline { margin: 0; color: var(--muted); font-size: 15px; }
+.article__byline strong { color: var(--cream); font-weight: 600; }
+.article__figure { max-width: 1040px; margin: 0 auto clamp(36px, 6vw, 64px); }
+.article__figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; filter: grayscale(1) contrast(1.12); }
+.article__answer { max-width: 720px; margin: 0 auto 40px; padding: 22px 24px; border-left: 3px solid var(--cream); background: var(--bg-2); }
+.article__answer .eyebrow { margin-bottom: 12px; }
+.article__answer p:last-child { margin: 0; font-size: 19px; color: var(--cream); }
+.article__body { max-width: 720px; margin: 0 auto; }
+.article__body > p:first-child { font-size: 20px; }
+.article__body h2 { margin: 54px 0 16px; font: italic 800 clamp(32px, 4.6vw, 46px)/.98 var(--display); text-transform: uppercase; }
+.article__body h3 { margin: 28px 0 8px; font: 600 23px/1.15 var(--display); letter-spacing: .03em; }
+.article__body ul, .article__body ol { margin: 0 0 1.2em; padding-left: 1.3em; }
+.article__body li { margin: 0 0 .55em; }
+.article__body li::marker { color: var(--muted); }
+.article__body strong { color: #fff; font-weight: 600; }
+.article__body a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.article__body a:hover { color: #fff; }
+.article__faq h3 { padding-top: 22px; border-top: 1px solid var(--line); }
+.article__cta { max-width: 720px; margin: 56px auto 0; padding: clamp(28px, 5vw, 44px); text-align: center; background: var(--bg-2); border: 1px solid var(--line); }
+.article__cta h2 { margin: 0 0 12px; font: italic 800 clamp(34px, 5vw, 52px)/.95 var(--display); text-transform: uppercase; }
+.article__cta p { color: var(--muted); }
+.article__cta .btn { margin-top: 8px; }
+.article__more { max-width: 720px; margin: 40px auto 0; text-align: center; }
+.article__more a { font: 600 16px/1 var(--display); letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
+.article__more a:hover { color: var(--cream); }

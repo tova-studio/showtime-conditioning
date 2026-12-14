@@ -21,6 +21,7 @@
   menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
   // The logo in the header takes you back to the top of the page (the header itself is fixed, so #top alone would not scroll)
   document.querySelector('.brand').addEventListener('click', (e) => {
+    if (!(e.currentTarget.getAttribute('href') || '').startsWith('#')) return; // on an article page the logo goes to the home page
     e.preventDefault();
     setMenu(false);
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -48,7 +49,9 @@
   }
 
   // 3. Enquiry form: sent to Jackson's email through FormSubmit without leaving the page
+  // (only the home page has the form: article pages skip this part)
   const form = document.querySelector('.form');
+  if (form) {
   const status = form.querySelector('.form__status');
   const say = (text, kind) => { status.textContent = text; status.className = 'form__status ' + (kind || ''); };
   form.addEventListener('submit', async (e) => {
@@ -74,6 +77,7 @@
       button.disabled = false;
     }
   });
+  }
 
   // 4. Videos: play muted and looping only while on screen; stay still with reduced motion; a pause button on each
   document.querySelectorAll('.duo__video').forEach((box) => {
