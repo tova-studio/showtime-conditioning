@@ -48,3 +48,8 @@
 .article__more { max-width: 720px; margin: 40px auto 0; text-align: center; }
 .article__more a { font: 600 16px/1 var(--display); letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
 .article__more a:hover { color: var(--cream); }
+
+/* A quote from Jackson inside an article */
+.article__body blockquote { margin: 32px 0; padding: 6px 0 6px 24px; border-left: 3px solid var(--cream); }
+.article__body blockquote p { margin: 0 0 10px; font: italic 600 clamp(22px, 2.6vw, 28px)/1.2 var(--display); color: var(--cream); }
+.article__body blockquote footer { font: 600 13px/1 var(--display); letter-spacing: .24em; text-transform: uppercase; color: var(--muted); }

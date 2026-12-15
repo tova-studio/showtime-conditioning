@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- PLACEHOLDER: set the real domain -->
+<!-- Addresses are the GitHub Pages ones until Showtime has its own domain: then change them here, in robots.txt and in each page's canonical and og:url. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://example.com/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://tova-studio.github.io/showtime-conditioning/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://tova-studio.github.io/showtime-conditioning/articles/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://tova-studio.github.io/showtime-conditioning/articles/why-train-with-a-boxer.html</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>

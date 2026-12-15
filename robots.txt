@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# PLACEHOLDER: set the real domain
-Sitemap: https://example.com/sitemap.xml
+# GitHub Pages address until Showtime has its own domain
+Sitemap: https://tova-studio.github.io/showtime-conditioning/sitemap.xml

@@ -64,3 +64,8 @@ Published at https://tova-studio.github.io/showtime-conditioning/ from its own r
 
 ## Preview
 Run `python3 -m http.server 8080` in this folder, then open http://localhost:8080.
+
+## Articles (from 16 Dec 2026)
+- `articles/index.html` lists the articles; each article is `articles/<name>.html`, built from the home page's header and footer with `css/article.css` (short answer box, FAQ, BlogPosting + FAQPage + BreadcrumbList data for Google and AI search). Linked from the menu ("Articles") and listed in `sitemap.xml`.
+- Live: "Why train with a boxer?" (16 Dec 2026). The other 9 written articles wait in Tova Growth → Showtime Conditioning (plan list) for Jackson's answers.
+- `sitemap.xml` and `robots.txt` use the GitHub Pages address until there's a domain.
