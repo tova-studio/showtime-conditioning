@@ -67,5 +67,6 @@ Run `python3 -m http.server 8080` in this folder, then open http://localhost:808
 
 ## Articles (from 16 Dec 2026)
 - `articles/index.html` lists the articles; each article is `articles/<name>.html`, built from the home page's header and footer with `css/article.css` (short answer box, FAQ, BlogPosting + FAQPage + BreadcrumbList data for Google and AI search). Linked from the menu ("Articles") and listed in `sitemap.xml`.
-- Live: "Why train with a boxer?" (16 Dec 2026). The other 9 written articles wait in Tova Growth → Showtime Conditioning (plan list) for Jackson's answers.
+- Live (16 Dec 2026): Why train with a boxer?; Boxing fitness in Christchurch; Losing weight with boxing-style training; Personal training for complete beginners; Fitness, endurance and performance. Each has "Read next" links to the others. Details Jackson has not confirmed were left out, not guessed. The other 5 written articles wait in Tova Growth → Showtime Conditioning (plan list) for Jackson's answers.
 - `sitemap.xml` and `robots.txt` use the GitHub Pages address until there's a domain.
+- Google Search Console: Tova's Google robot is the verified owner of this address (file `google5f1761264d51f19a.html`, keep it) and the sitemap is submitted; Growth reads the search figures.
