@@ -101,13 +101,16 @@
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
 })();
 
-/* Pearl white hero: switch once the emblem has risen away as it starts to rise (straight away when it is hidden) */
+/* Hero finish: the title turns pearl as the emblem starts to rise; the Start your journey button turns gold
+   only once the emblem has gone and the title has settled in place (both straight away when the emblem is hidden) */
 (function () {
   var t = document.querySelector('.hero__title'), h = document.querySelector('.hero'), m = document.querySelector('.hero__mark');
   if (!t) return;
-  var go = function () { t.classList.add('pearl'); if (h) h.classList.add('is-pearl'); document.documentElement.classList.add('hero-done'); };
+  var pearl = function () { t.classList.add('pearl'); if (h) h.classList.add('is-pearl'); };
+  var gold = function () { pearl(); document.documentElement.classList.add('hero-done'); };
   var hidden = !m || getComputedStyle(m).display === 'none';
-  if (hidden) return go();
-  m.addEventListener('animationstart', function (e) { if (e.animationName === 'mark-out') go(); });
-  setTimeout(go, 7000); /* safety net if the intro never runs */
+  if (hidden) return gold();
+  m.addEventListener('animationstart', function (e) { if (e.animationName === 'mark-out') pearl(); });
+  m.addEventListener('animationend', function (e) { if (e.animationName === 'mark-out') setTimeout(gold, 250); });
+  setTimeout(gold, 8000); /* safety net if the intro never runs */
 })();
