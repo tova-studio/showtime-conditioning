@@ -257,5 +257,3 @@ input[aria-invalid="true"] { border-color: #e08a7a; }
 .hero__title.pearl .ruled::before, .hero__title.pearl .ruled::after { background: rgba(251,250,246,.85); }
 .hero.is-pearl .hero__lead { color: #ebe8e1; }
 .js .hero__title.reveal, .js .hero__lead.reveal { transition: opacity .8s var(--ease), transform .8s var(--ease), color 1.4s var(--ease); }
-/* Hero photo (faceoff): keep the fighter on the right in view on narrow screens */
-@media (max-width: 700px) { .hero__bg img { object-position: 70% 30%; } }
