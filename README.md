@@ -60,7 +60,7 @@ A one-page website for Showtime Conditioning (coach Jackson Rossiter-Campbell), 
 - `js/main.js`: the menu, reveal on scroll, the enquiry form, and both videos (they play silently while on screen, have a pause button, and never move for people who turn off motion).
 
 ## Live
-Published at https://tova-studio.github.io/showtime-conditioning/ from its own repo, `tova-studio/showtime-conditioning` (GitHub Pages, `main`). To update it, bump the `?v=` number on the style.css and main.js links in index.html (so browsers fetch the new files), commit here and push to that repo by URL (no saved remote).
+Published at https://showtimeconditioning.com/ (domain at Crazy Domains: A records to GitHub Pages 185.199.108-111.153, www CNAME to tova-studio.github.io; `CNAME` file in this repo) from its own repo, `tova-studio/showtime-conditioning` (GitHub Pages, `main`). To update it, bump the `?v=` number on the style.css and main.js links in index.html (so browsers fetch the new files), commit here and push to that repo by URL (no saved remote).
 
 ## Preview
 Run `python3 -m http.server 8080` in this folder, then open http://localhost:8080.

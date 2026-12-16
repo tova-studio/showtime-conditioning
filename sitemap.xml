@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Addresses are the GitHub Pages ones until Showtime has its own domain: then change them here, in robots.txt and in each page's canonical and og:url. -->
+<!-- showtimeconditioning.com: keep these in step with each page's canonical and og:url. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tova-studio.github.io/showtime-conditioning/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://tova-studio.github.io/showtime-conditioning/articles/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://tova-studio.github.io/showtime-conditioning/articles/boxing-fitness-christchurch.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://tova-studio.github.io/showtime-conditioning/articles/boxing-training-weight-loss.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://tova-studio.github.io/showtime-conditioning/articles/fitness-endurance-performance.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://tova-studio.github.io/showtime-conditioning/articles/personal-training-for-beginners.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://tova-studio.github.io/showtime-conditioning/articles/why-train-with-a-boxer.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://showtimeconditioning.com/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://showtimeconditioning.com/articles/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://showtimeconditioning.com/articles/boxing-fitness-christchurch.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://showtimeconditioning.com/articles/boxing-training-weight-loss.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://showtimeconditioning.com/articles/fitness-endurance-performance.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://showtimeconditioning.com/articles/personal-training-for-beginners.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://showtimeconditioning.com/articles/why-train-with-a-boxer.html</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
