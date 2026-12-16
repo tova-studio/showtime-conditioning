@@ -100,3 +100,14 @@
   // 5. Footer year
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
 })();
+
+/* Pearl white hero: switch once the emblem has risen away as it starts to rise (straight away when it is hidden) */
+(function () {
+  var t = document.querySelector('.hero__title'), h = document.querySelector('.hero'), m = document.querySelector('.hero__mark');
+  if (!t) return;
+  var go = function () { t.classList.add('pearl'); if (h) h.classList.add('is-pearl'); };
+  var hidden = !m || getComputedStyle(m).display === 'none';
+  if (hidden) return go();
+  m.addEventListener('animationstart', function (e) { if (e.animationName === 'mark-out') go(); });
+  setTimeout(go, 7000); /* safety net if the intro never runs */
+})();

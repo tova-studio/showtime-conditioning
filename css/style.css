@@ -91,7 +91,7 @@ p.ph, blockquote.ph { padding: 12px 14px; }
 .hero__mark { --w: clamp(170px, 24vw, 270px); position: relative; display: inline-block; vertical-align: top; width: var(--w); height: calc(var(--w) * 1.04); margin-bottom: 18px; perspective: 900px; transform-origin: 50% 0; }
 .hero__logo { display: block; width: var(--w); height: calc(var(--w) * 1.04); filter: drop-shadow(0 6px 30px rgba(0,0,0,.6)); }
 /* Intro on every load: silver fills the wreath from the bottom up like a meter, the logo spins 360, then it leaves the screen */
-.hero__mark::after { content: ""; position: absolute; top: 0; left: 0; width: var(--w); height: calc(var(--w) * 1.04); pointer-events: none; clip-path: inset(100% 0 0 0); background: #fff;
+.hero__mark::after { content: ""; position: absolute; top: 0; left: 0; width: var(--w); height: calc(var(--w) * 1.04); pointer-events: none; clip-path: inset(100% 0 0 0); background: #fbfaf6;
   -webkit-mask: url(../images/emblem-hd.webp) center / contain no-repeat; mask: url(../images/emblem-hd.webp) center / contain no-repeat; }
 /* the band of light that rides up with the white fill, inside the wreath's leaves only */
 .hero__mark::before { content: ""; position: absolute; top: 0; left: 0; width: var(--w); height: calc(var(--w) * 1.04); z-index: 1; pointer-events: none; opacity: 0;
@@ -103,7 +103,7 @@ p.ph, blockquote.ph { padding: 12px 14px; }
 @keyframes mark-fill { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
 @keyframes mark-band { 0% { opacity: 0; background-position: 0 130%; } 8% { opacity: 1; } 90% { opacity: 1; } 100% { opacity: 0; background-position: 0 -30%; } }
 @keyframes mark-spin { from { transform: rotateY(0); } to { transform: rotateY(360deg); } }
-@keyframes mark-out { to { opacity: 0; transform: scale(.4); height: 0; margin-bottom: 0; visibility: hidden; } }
+@keyframes mark-out { 0% { opacity: 1; transform: translateY(0) scale(1); } 100% { opacity: 0; transform: translateY(-90px) scale(.55); height: 0; margin-bottom: 0; visibility: hidden; } }
 .hero__title { font: italic 800 clamp(40px, 7vw, 84px)/1 var(--display); text-transform: uppercase; letter-spacing: .02em; margin-bottom: 22px; }
 .ruled { display: flex; align-items: center; justify-content: center; gap: 22px; margin-top: 10px; font: italic 600 clamp(18px, 2.6vw, 30px)/1 var(--display); letter-spacing: .42em; }
 .ruled::before, .ruled::after { content: ""; flex: 0 1 140px; height: 1px; background: rgba(236, 228, 210, .7); }
@@ -249,3 +249,11 @@ input[aria-invalid="true"] { border-color: #e08a7a; }
 /* About: Jackson's own words as a pull quote */
 .pull { margin: 26px 0 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--cream); font: italic 700 clamp(20px, 2.4vw, 26px)/1.25 var(--display); }
 .pull cite { display: block; margin-top: 10px; font: 600 13px/1 var(--display); font-style: normal; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+
+/* Pearl white hero: once the emblem rises away, the title and lead move to pearl */
+.hero__title, .hero__lead { transition: color 1.4s var(--ease); }
+.hero__title .ruled::before, .hero__title .ruled::after { transition: background 1.4s var(--ease); }
+.hero__title.pearl { color: #fbfaf6; text-shadow: 0 2px 24px rgba(0,0,0,.35); }
+.hero__title.pearl .ruled::before, .hero__title.pearl .ruled::after { background: rgba(251,250,246,.85); }
+.hero.is-pearl .hero__lead { color: #ebe8e1; }
+.js .hero__title.reveal, .js .hero__lead.reveal { transition: opacity .8s var(--ease), transform .8s var(--ease), color 1.4s var(--ease); }
