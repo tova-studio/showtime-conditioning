@@ -105,7 +105,7 @@
 (function () {
   var t = document.querySelector('.hero__title'), h = document.querySelector('.hero'), m = document.querySelector('.hero__mark');
   if (!t) return;
-  var go = function () { t.classList.add('pearl'); if (h) h.classList.add('is-pearl'); };
+  var go = function () { t.classList.add('pearl'); if (h) h.classList.add('is-pearl'); document.documentElement.classList.add('hero-done'); };
   var hidden = !m || getComputedStyle(m).display === 'none';
   if (hidden) return go();
   m.addEventListener('animationstart', function (e) { if (e.animationName === 'mark-out') go(); });
