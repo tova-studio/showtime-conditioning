@@ -4,7 +4,6 @@
 
 /* 1. Tokens */
 :root {
-  --gold-shine: linear-gradient(125deg, #7a5a14 0%, #c99a2e 18%, #f3d27a 32%, #fff3c4 40%, #e0b44c 48%, #a77b22 60%, #d9ae48 72%, #fbe7a1 80%, #b8862a 90%, #7a5a14 100%);
   --gold: #d6a940;
   --bg: #0a0a0a;
   --bg-2: #121212;
@@ -93,14 +92,13 @@ p.ph, blockquote.ph { padding: 12px 14px; }
 .hero__mark { --w: clamp(170px, 24vw, 270px); position: relative; display: inline-block; vertical-align: top; width: var(--w); height: calc(var(--w) * 1.04); margin-bottom: 18px; perspective: 900px; transform-origin: 50% 0; }
 .hero__logo { display: block; width: var(--w); height: calc(var(--w) * 1.04); filter: drop-shadow(0 6px 30px rgba(0,0,0,.6)); }
 /* Intro on every load: silver fills the wreath from the bottom up like a meter, the logo spins 360, then it leaves the screen */
-.hero__mark::after { content: ""; position: absolute; top: 0; left: 0; width: var(--w); height: calc(var(--w) * 1.04); pointer-events: none; clip-path: inset(100% 0 0 0); background: var(--gold-shine) 0 0 / 260% 260%;
+.hero__mark::after { content: ""; position: absolute; top: 0; left: 0; width: var(--w); height: calc(var(--w) * 1.04); pointer-events: none; clip-path: inset(100% 0 0 0); background: #fbfaf6;
   -webkit-mask: url(../images/emblem-hd.webp) center / contain no-repeat; mask: url(../images/emblem-hd.webp) center / contain no-repeat; }
 /* the band of light that rides up with the white fill, inside the wreath's leaves only */
 .hero__mark::before { content: ""; position: absolute; top: 0; left: 0; width: var(--w); height: calc(var(--w) * 1.04); z-index: 1; pointer-events: none; opacity: 0;
-  background: linear-gradient(to top, transparent 0%, rgba(255,244,210,.75) 30%, #fffaf0 50%, rgba(255,244,210,.75) 70%, transparent 100%) 0 130% / 100% 26% no-repeat;
+  background: linear-gradient(to top, transparent 0%, rgba(255,255,255,.7) 30%, #fff 50%, rgba(255,255,255,.7) 70%, transparent 100%) 0 130% / 100% 26% no-repeat;
   -webkit-mask: url(../images/emblem-hd.webp) center / contain no-repeat; mask: url(../images/emblem-hd.webp) center / contain no-repeat; }
-.hero__mark.is-in::after { animation: mark-fill 1.8s .4s cubic-bezier(.45,0,.3,1) forwards, mark-glint 2.6s .4s ease-in-out forwards; }
-@keyframes mark-glint { from { background-position: 0 0; } to { background-position: 100% 100%; } }
+.hero__mark.is-in::after { animation: mark-fill 1.8s .4s cubic-bezier(.45,0,.3,1) forwards; }
 .hero__mark.is-in::before { animation: mark-band 1.8s .4s cubic-bezier(.45,0,.3,1) forwards; }
 .hero__mark.is-in { animation: mark-spin 1.2s 2.3s cubic-bezier(.65,0,.35,1) both, mark-out .9s 3.6s cubic-bezier(.5,0,.75,0) forwards; }
 @keyframes mark-fill { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
@@ -261,13 +259,13 @@ input[aria-invalid="true"] { border-color: #e08a7a; }
 .hero.is-pearl .hero__lead { color: #ebe8e1; }
 .js .hero__title.reveal, .js .hero__lead.reveal { transition: opacity .8s var(--ease), transform .8s var(--ease), color 1.4s var(--ease); }
 
-/* Gold buttons: Start your journey (hero + header) turns shiny gold once the emblem has risen away */
-.hero .btn:not(.btn--ghost), .nav__menu .btn { position: relative; overflow: hidden; isolation: isolate; transition: background .25s var(--ease), color .25s var(--ease), transform .25s var(--ease), border-color 1.2s var(--ease); }
-.hero .btn:not(.btn--ghost)::before, .nav__menu .btn::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(135deg, #b8862a 0%, #e6bf5c 35%, #fbe7a1 50%, #e2b54e 65%, #a97c22 100%); opacity: 0; transition: opacity 1.2s var(--ease), filter .25s var(--ease); }
-.hero .btn:not(.btn--ghost)::after, .nav__menu .btn::after { content: ""; position: absolute; top: -20%; bottom: -20%; left: 0; width: 40%; z-index: -1; background: linear-gradient(100deg, transparent, rgba(255,255,255,.65), transparent); transform: translateX(-160%) skewX(-18deg); pointer-events: none; }
-.hero-done .hero .btn:not(.btn--ghost), .hero-done .nav__menu .btn { border-color: var(--gold); color: #17120a; }
-.hero-done .hero .btn:not(.btn--ghost)::before, .hero-done .nav__menu .btn::before { opacity: 1; }
-.hero-done .hero .btn:not(.btn--ghost)::after, .hero-done .nav__menu .btn::after { animation: btn-shine 1.2s .9s var(--ease) forwards; }
-.hero-done .hero .btn:not(.btn--ghost):hover, .hero-done .nav__menu .btn:hover { border-color: #f0cf72; }
-.hero-done .hero .btn:not(.btn--ghost):hover::before, .hero-done .nav__menu .btn:hover::before { filter: brightness(1.12); }
+/* Gold buttons: the hero Start your journey button turns shiny gold once the emblem has risen away */
+.hero .btn:not(.btn--ghost) { position: relative; overflow: hidden; isolation: isolate; transition: background .25s var(--ease), color .25s var(--ease), transform .25s var(--ease), border-color 1.2s var(--ease); }
+.hero .btn:not(.btn--ghost)::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(135deg, #b8862a 0%, #e6bf5c 35%, #fbe7a1 50%, #e2b54e 65%, #a97c22 100%); opacity: 0; transition: opacity 1.2s var(--ease), filter .25s var(--ease); }
+.hero .btn:not(.btn--ghost)::after { content: ""; position: absolute; top: -20%; bottom: -20%; left: 0; width: 40%; z-index: -1; background: linear-gradient(100deg, transparent, rgba(255,255,255,.65), transparent); transform: translateX(-160%) skewX(-18deg); pointer-events: none; }
+.hero-done .hero .btn:not(.btn--ghost) { border-color: var(--gold); color: #17120a; }
+.hero-done .hero .btn:not(.btn--ghost)::before { opacity: 1; }
+.hero-done .hero .btn:not(.btn--ghost)::after { animation: btn-shine 1.2s .9s var(--ease) forwards; }
+.hero-done .hero .btn:not(.btn--ghost):hover { border-color: #f0cf72; }
+.hero-done .hero .btn:not(.btn--ghost):hover::before { filter: brightness(1.12); }
 @keyframes btn-shine { to { transform: translateX(360%) skewX(-18deg); } }
